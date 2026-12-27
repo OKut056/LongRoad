@@ -1,0 +1,29 @@
+<Module>
+  <Name value="长路 · 家族成长"/>
+  <Id value="LongRoad"/>
+  <Version value="v1.3.0"/>
+  <ModuleCategory value="Singleplayer"/>
+  <ModuleType value="Community"/>
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony"/>
+    <DependedModule Id="Native"/>
+    <DependedModule Id="SandBoxCore"/>
+    <DependedModule Id="Sandbox"/>
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="LongRoad"/>
+      <DLLName value="LongRoad.dll"/>
+      <SubModuleClassType value="LongRoad.Entry"/>
+      <Tags><Tag key="DedicatedServerType" value="none"/></Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls/>
+</Module>
+
+
+
+
