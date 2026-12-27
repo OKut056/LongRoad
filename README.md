@@ -1,8 +1,12 @@
 # LongRoad · 长路
 
-《骑马与砍杀 2》单人模组。主角和本家族成员可以继续升过 62 级。保留原版升到 62 级所需的经验，只调整之后获得的角色经验。其他家族不变。
+简体中文 · [English](README.en.md)
 
-[下载 LongRoad 1.3.0](packages/LongRoad-1.3.0.zip?raw=true)
+《骑马与砍杀 2》单人模组。主角和本家族成员可以继续升过 62 级。保留原版升到 62 级所需的经验，倍率只作用于新获得的角色经验。其他家族不变。
+
+[下载 LongRoad 1.3.0](https://github.com/OKut056/LongRoad/releases/download/v1.3.0/LongRoad-1.3.0.zip) · [最新版本](https://github.com/OKut056/LongRoad/releases/latest)
+
+请在 Releases 的 Assets 中选择 `LongRoad-版本号.zip`。GitHub 自动生成的 Source code 包不含编译好的模组。
 
 ## 安装
 
@@ -45,3 +49,8 @@ longroad.refund ID confirm
 Windows PowerShell 运行 `./build.ps1 -Game '游戏根目录'`。构建需要本机游戏、Harmony、MCM v5 以及 .NET Framework 4.x 编译器。运行模组时 MCM 可选。输出位于 dist，第三方程序集不随安装包发布。
 
 离线测试包含模拟英雄升级、入族和离族、洗点、无 MCM 加载，以及使用真实 MCM 类型和模拟设置实例切换倍率。尚未完成游戏内菜单、存档与其他模组兼容性验证。
+
+## 贡献者
+
+- [OKut056](https://github.com/OKut056) · 项目维护、玩法设计与平衡
+- OpenAI Codex · 协助开发、离线测试与文档编写
